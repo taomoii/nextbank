@@ -3762,6 +3762,10 @@ button, input, optgroup, select, textarea {
   }
 }
 
+.item.teaching {
+  padding-top: 76px;
+}
+
 .teaching .tab {
   top: 0;
 }
@@ -7243,6 +7247,7 @@ from {
 #app .item.teaching h2.tit-type1 {
   color: #143b63;
   line-height: 1.25;
+  margin-top: 0;
   margin-bottom: 40px;
 }
 
@@ -7743,4 +7748,10 @@ from {
 
 .teaching-label {
   font-size: .9em;
+}
+
+@media (max-width: 767px) {
+  .item.teaching {
+    padding-top: 40px;
+  }
 }
